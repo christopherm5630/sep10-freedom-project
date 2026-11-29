@@ -16,5 +16,16 @@ Topic: **Sports**
     * games,training, and days off
   * these apps help you stay more organized
 ## Part B: possible future technology
-* Idea
-  * Detail
+* tracker in the ground
+  * tracks players positions to make decisions about fouls more accurate
+  * tracks balls better so that people aren't confused
+  * helps refs make decisions faster 
+* microphone built in gear
+  * makes communicating easier in bigger fields
+  * you can use Morse code to talk so you can make secret plays
+  * helps you communicate with teammates and coach for plays and better decisions
+* robot referees
+  * always make the right decisions
+  * makes games more fair for everybody
+  * no more blaming the reefs for your team losing
+  * no more rigged games where refs get payed by a team to help them win.
