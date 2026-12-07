@@ -10,6 +10,7 @@ Topic: **Sports**
   * some of the tech that analyzes:[Onform](https://onform.com/),Cataapult One, WHOOP, ENGO 3.
   * these tech would track data and use that data to help analyze what you need to improve on so you can do better and improve in the future.
   * this type of tech is mostly used while playing your sports or when you are at practice so you know what to do to recover so that you can preform better.
+  * You can also use some of these while sleeping to track your recovery
 * other tech that doesn't analyze data
   * some other tech that I found:[Proxi Sports](https://proxiapp.net/), and [Graft](https://graft.fit/)
   * these apps would help organize events
@@ -19,13 +20,17 @@ Topic: **Sports**
 * tracker in the ground
   * tracks players positions to make decisions about fouls more accurate
   * tracks balls better so that people aren't confused
-  * helps refs make decisions faster 
-* microphone built in gear
+  * helps refs make decisions faster
+  * can be used in all sports where balls are used
+* communication device built in gear
   * makes communicating easier in bigger fields
   * you can use Morse code to talk so you can make secret plays
   * helps you communicate with teammates and coach for plays and better decisions
+  * can be used in any sized field for every sport
 * robot referees
   * always make the right decisions
   * makes games more fair for everybody
   * no more blaming the reefs for your team losing
-  * no more rigged games where refs get payed by a team to help them win.
+  * no more rigged games where refs get paid by a team to help them win.
+  * they would be used in sports where there is a lot of running involved in a huge field
+  * they can also be used in small fields but it would be multiple cameras around the court/field to see every angle possible
