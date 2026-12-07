@@ -11,11 +11,14 @@ Topic: **Sports**
   * these tech would track data and use that data to help analyze what you need to improve on so you can do better and improve in the future.
   * this type of tech is mostly used while playing your sports or when you are at practice so you know what to do to recover so that you can preform better.
   * You can also use some of these while sleeping to track your recovery
+  * the data can be seen by coaches so that they can train you on what you need improvement with
 * other tech that doesn't analyze data
   * some other tech that I found:[Proxi Sports](https://proxiapp.net/), and [Graft](https://graft.fit/)
   * these apps would help organize events
     * games,training, and days off
   * these apps help you stay more organized
+  * they help build a schedule that other people can see so they know when you are free
+  * you can make organize events fast with other people or random people when they want to play
 ## Part B: possible future technology
 * tracker in the ground
   * tracks players positions to make decisions about fouls more accurate
