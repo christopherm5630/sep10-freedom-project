@@ -37,3 +37,4 @@ Topic: **Sports**
   * no more rigged games where refs get paid by a team to help them win.
   * they would be used in sports where there is a lot of running involved in a huge field
   * they can also be used in small fields but it would be multiple cameras around the court/field to see every angle possible
+  * the robots also cant be tampered with so that they  are always fair
