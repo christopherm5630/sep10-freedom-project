@@ -12,9 +12,8 @@ Topic: **Sports**
   * this type of tech is mostly used while playing your sports or when you are at practice so you know what to do to recover so that you can preform better.
   * You can also use some of these while sleeping to track your recovery
   * the data can be seen by coaches so that they can train you on what you need improvement with
-  # Images
-  [WHOOP img](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSIYQPERAZdWEyz8ESOsZmkgcWNy7Otdh73qXZHeRGVuLUN6cf-H5AWMsw&s=10)
-[ENGO 3](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQxZ5cbg1tVFfcZnWTr8shkFaTo5oRp-HOnqnCpG1xvv7tNsBq5Bpa9LVFK&s=10)
+  * [WHOOP img](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSIYQPERAZdWEyz8ESOsZmkgcWNy7Otdh73qXZHeRGVuLUN6cf-H5AWMsw&s=10)
+* [ENGO 3 img](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQxZ5cbg1tVFfcZnWTr8shkFaTo5oRp-HOnqnCpG1xvv7tNsBq5Bpa9LVFK&s=10)
 * other tech that doesn't analyze data
   * some other tech that I found:[Proxi Sports](https://proxiapp.net/), and [Graft](https://graft.fit/)
   * these apps would help organize events
