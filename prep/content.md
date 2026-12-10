@@ -13,6 +13,8 @@ Topic: **Sports**
   * You can also use some of these while sleeping to track your recovery
   * the data can be seen by coaches so that they can train you on what you need improvement with
 * other tech that doesn't analyze data
+  [WHOOP img](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSIYQPERAZdWEyz8ESOsZmkgcWNy7Otdh73qXZHeRGVuLUN6cf-H5AWMsw&s=10)
+  
   * some other tech that I found:[Proxi Sports](https://proxiapp.net/), and [Graft](https://graft.fit/)
   * these apps would help organize events
     * games,training, and days off
