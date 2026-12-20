@@ -1,7 +1,14 @@
 # Entry 3
-##### X/X/XX
+##### 12/16/26
+## Content
 
-Text
+## Engineering design process
+## Skills
+
+### 
+###
+## summary
+
 
 [Previous](entry02.md) | [Next](entry04.md)
 
