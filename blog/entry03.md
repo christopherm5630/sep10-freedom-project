@@ -8,8 +8,9 @@ I am currently in the third stage of the engineering design process which is bra
 ### Creativity
 I have improved on my Creativity skills since during this part of the project I had to think about new ideas that could be created but still haven't been invented and in the future I can use this Creativity to come up with new ideas that will help me solve solutions or come up with new things that can help me solve problems since there might be things that haven't been created yet but they would be extremely useful for me and with my Creativity I can make those new things.
 ### Consideration
-
+Another skill I have improved on is my consideration since I had to think about how the new inventions would be useful for me and other people and how it would impact how people such as would it improve or make something worse since some inventions might look good and useful at the start but when you make them it can negatively impact many people. I will use this skill in the future to also consider other ideas from other people since my ideas might not always work and be the best and I will need to take feedback from other to improve onto my idea.
 ## summary
+Overall I am happy about the new technologies that I have thought about but I will still try to think about more tech that can be made or more things that can be added on to the new tech that I have already thought of since there is many things that can be created since there are many different sports in the world and those sports can all have different inventions made specifically for them so I will  continue to think about more tech that can be created
 
 
 [Previous](entry02.md) | [Next](entry04.md)
